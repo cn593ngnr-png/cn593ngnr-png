@@ -1,16 +1,37 @@
-## Hi there 👋
+# Alex Morgan
 
-<!--
-**cn593ngnr-png/cn593ngnr-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer | Open Source Enthusiast
 
-Here are some ideas to get you started:
+Building tools around developer productivity, automation, and AI workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+* 🔭 Working on developer tools and automation projects
+* 🌱 Learning distributed systems and machine learning
+* 💡 Interested in open-source software
+* ☕ Powered by coffee and curiosity
+
+## Skills
+
+* Python
+* JavaScript / TypeScript
+* Docker
+* Linux
+* GitHub Actions
+* Cloud Infrastructure
+
+## Projects
+
+### FlowKit
+
+A lightweight workflow automation framework.
+
+### DevLens
+
+A developer productivity dashboard for tracking engineering metrics.
+
+### OpenPrompt
+
+A collection of reusable AI prompts and utilities.
+
+
